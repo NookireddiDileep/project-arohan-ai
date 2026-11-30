@@ -480,3 +480,18 @@ It should answer:
 > **Record it.**
 >
 > **One Step Higher. Every Day. 🚀**
+
+## 2026-11-30 — Red Hat AI + NVIDIA RTX PRO AI Factory Reference Note
+
+### What changed
+
+- Added `engineering/hpc-ai-infrastructure/reference/redhat-nvidia-rtx-pro-ai-factory.md`: summary of the Red Hat AI Enterprise 3.5 / OpenShift 4.22.14 deployment on the NVIDIA RTX PRO AI Factory (2-8-5-200) reference architecture.
+- Added a "Reference architectures" table to the HPC & AI infrastructure module README.
+
+### Problem
+
+The module had no worked example of a full validated AI factory design tying OpenShift, GPU/Network operators, RoCE fabrics and distributed inference together.
+
+### Outcome
+
+A single reference for Phases 3 and 5. Reference only: no lab evidence is claimed.

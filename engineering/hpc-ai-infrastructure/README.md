@@ -136,6 +136,14 @@ Theory: AI-infra notes 1–9 in the [curriculum](../notes/CURRICULUM.md).
 
 ---
 
+## Reference architectures
+
+| Reference | Covers | Status |
+|---|---|---|
+| [Red Hat AI + NVIDIA RTX PRO AI Factory (2-8-5-200)](reference/redhat-nvidia-rtx-pro-ai-factory.md) | Bare-metal OpenShift AI factory: node pattern, scalable units, RoCE/EVPN fabrics, operator install order, llm-d, version matrix, ops gotchas | Reference only (feeds Phases 3 and 5) |
+
+---
+
 ## Interview readiness checklist
 
 - [ ] Explain a Slurm job's life from `sbatch` to completion, and every reason it can pend
