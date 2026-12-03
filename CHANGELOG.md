@@ -495,3 +495,18 @@ The module had no worked example of a full validated AI factory design tying Ope
 ### Outcome
 
 A single reference for Phases 3 and 5. Reference only: no lab evidence is claimed.
+
+## 2026-12-03 — Lab 07: LLM Gateway on OpenShift (planned)
+
+### What changed
+
+- Added `labs/07-llm-gateway-on-openshift/README.md`: planned lab to run an open-source LLM gateway (FreeLLMAPI or OmniRoute, LiteLLM as comparison) on OpenShift with TLS route, secrets, per-team quotas, monitoring and 5 break-fix drills.
+- Listed Lab 07 in the main README.
+
+### Problem
+
+The project had no lab on the API/gateway layer of AI inference: routing, rate limits, failover and cost/quota control.
+
+### Outcome
+
+A one-weekend lab outline that bridges OpenShift platform skills and AI inference operations. Planned only: no lab evidence is claimed.
