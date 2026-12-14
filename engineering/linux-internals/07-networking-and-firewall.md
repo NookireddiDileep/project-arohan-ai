@@ -1,5 +1,7 @@
 # 07 – Networking and Firewall ("Bouncers")
 
+> 🔬 **Hands-on:** network namespaces, veth pairs, a bridge and MASQUERADE built and broken by hand in [Lab 04: container networking from scratch](https://github.com/NookireddiDileep/kubernetes-labs/blob/main/06-container-internals/labs/lab-04-container-networking/README.md).
+
 ## netfilter: where the bouncers stand
 
 ```

@@ -1,5 +1,7 @@
 # 05 – cgroups and Namespaces ("Prisoners" and "Parallel universes")
 
+> 🔬 **Hands-on:** built by hand in [Lab 01: a container by hand](https://github.com/NookireddiDileep/kubernetes-labs/blob/main/06-container-internals/labs/lab-01-container-by-hand/README.md) (namespaces), [Lab 02](https://github.com/NookireddiDileep/kubernetes-labs/blob/main/06-container-internals/labs/lab-02-cgroups-oom-killer/README.md) (cgroups), [Lab 05](https://github.com/NookireddiDileep/kubernetes-labs/blob/main/06-container-internals/labs/lab-05-runtime-chain/README.md) (finding them in a real container) and [Lab 06](https://github.com/NookireddiDileep/kubernetes-labs/blob/main/06-container-internals/labs/lab-06-container-security/README.md) (capabilities, seccomp, user namespaces).
+
 > **A container is just a process** with: namespaces (what it can *see*) + cgroups (what it can *use*) + capabilities/seccomp/SELinux (what it can *do*) + an overlay root filesystem. This one sentence is the bridge from Linux admin to OpenShift engineer.
 
 ## Prisoners: cgroups

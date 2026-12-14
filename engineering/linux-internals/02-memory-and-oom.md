@@ -1,5 +1,7 @@
 # 02 – Memory and the OOM Killer ("Killers")
 
+> 🔬 **Hands-on:** I reproduced a cgroup OOM kill and exit code 137 by hand in [Lab 02: memory limits and the OOM killer](https://github.com/NookireddiDileep/kubernetes-labs/blob/main/06-container-internals/labs/lab-02-cgroups-oom-killer/README.md).
+
 ## Virtual memory in 60 seconds
 
 - Every process gets its own **virtual address space**. The MMU translates virtual → physical pages (4 KiB) using **page tables**; the TLB caches translations.
